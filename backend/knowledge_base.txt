@@ -1,0 +1,149 @@
+Home
+About
+Skills
+Experience
+Projects
+Education
+Contact
+HARSH CHANDAK
+Data Analyst
+Transforming Raw Data into Actionable Intelligence
+Driving business growth through data-driven insights, advanced analytics, and powerful visualizations
+View Projects
+Download Resume
+01
+About Me
+I’m a data analyst who turns complex data into clear, actionable insights. I enjoy working with Python, SQL, and visualization tools to help businesses make smarter, data-driven decisions.
+My approach combines technical proficiency with business acumen, ensuring that every
+analysis not only answers the right questions but also delivers measurable value. From
+exploratory data analysis to building interactive dashboards, I create solutions that
+empower teams to make data-driven decisions with confidence.
+5+
+Projects Completed
+5+
+Tools Mastered
+100%
+Dedication
+02
+Technical Arsenal
+🐍
+Python
+Data manipulation, analysis, and automation
+💾
+SQL
+Database querying and management
+📊
+Power BI
+Interactive dashboards and reporting
+📈
+Excel
+Advanced formulas, pivot tables, VBA
+🔢
+Statistics
+Statistical modeling and hypothesis testing
+🐼
+Pandas & NumPy
+Data wrangling and numerical computing
+03
+Professional Experience
+Feb 2026
+—
+Present
+Calculating...
+Data Analyst
+Cognizant Technology Solutions
+Monitor and analyse real-time data from multiple datasets
+Adapt quickly in a rapidly changing environment
+Jan 2024
+—
+Feb 2026
+2 years 1 month
+Medical Sales Analyst
+Orikam Healthcare
+Prepared daily sales and stock reports to track performance, inventory movement, and market demand.
+Analyzed doctor prescribing behavior and sales trends to identify growth opportunities.
+Forecasted future sales patterns using historical data to support planning and decision-making.
+Provided data-driven insights that helped optimize strategy and contribute to company growth.
+Feb 2023
+—
+Nov 2023
+6 months
+ADCA Course Trainer
+Udhayretech Systems
+Trained students in Python, Java, C++, Web Development, and MS Office tools as part of the Advanced Diploma in Computer Application (ADCA) program.
+Delivered hands-on sessions focused on practical coding, problem-solving, and real-world applications.
+Mentored students while continuously learning and upgrading my own technical skills alongside teaching.
+Simplified complex programming concepts to help students build strong technical foundations and confidence.
+04
+Featured Projects
+01
+Customer Behavior Analysis
+End-to-end analysis of customer shopping behavior to identify patterns, preferences, and trends. Delivered actionable insights to support better decision-making and customer-focused strategies.
+Python
+Pandas
+SQL
+Power BI
+View Project →
+02
+Hospital Management Analysis
+Analyzed hospital data to understand patient flow, length of stay, and billing patterns. Identified insights to support operational efficiency and better healthcare management decisions.
+Python
+Pandas
+Numpy
+SQL
+View Project →
+03
+SQL Projects
+SQL projects including Dental Distributor and Inventory Management Systems. Designed relational databases to manage products, doctors, and sales data. Used joins, grouping, and aggregation to analyze monthly sales, stock levels, and overall business performance.
+MySQL
+WorkBench
+View Project →
+04
+Machine Learning
+Implemented machine learning concepts to analyze datasets and extract meaningful insights. Focused on understanding patterns, relationships, and predictive behavior within the data
+Python
+NumPy
+Pandas
+View Project →
+05
+Educations
+🎓
+Masters of Computer Applications
+University Of Madras
+2025 - 2027
+Focused on advanced computing, software development, and data-driven technologies.
+🎓
+Bachelors of Computer Applications
+Dwarka Doss Goverdhan Doss Vaishnav College
+2022 - 2025
+Focused on hands-on exposure to programming, databases, and application development.
+06
+Certifications
+✓
+Data Science
+Greens Technologies • 2025
+View→
+✓
+Advanced Diploma In Computer Application
+Udhayretech Systems • 2023
+View→
+✓
+DevOps
+CamBetch • 2024
+View→
+✓
+Ethical Hacking
+AICL • 2023
+View→
+07
+Let's Connect
+Get In Touch
+I'm always open to discuss new projects, creative ideas, or opportunities
+to be part of your visions. Let's turn data into insights together.
+harshtchandak@gmail.com
+Harsh Chandak
+harsh08chandak
+Home
+Skills
+Projects
+© 2026 Harsh Chandak. All rights reserved.
